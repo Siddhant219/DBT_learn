@@ -2,4 +2,4 @@
 
     {{ col1 }} * {{col2}}
 
-{% endmacro %}
+{% endmacro %} 
