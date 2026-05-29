@@ -1,6 +1,10 @@
 sources:
   - name: source
+<<<<<<< HEAD
+    database: dbt_tutorial_dev
+=======
     database: "{{ target.catalog }}"
+>>>>>>> main
     schema: source
     tables:
       - name: dim_customer
